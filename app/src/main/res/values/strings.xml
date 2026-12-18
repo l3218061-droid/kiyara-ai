@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kiyara</string>
+    <string name="widget_name">Kiyara Voice HUD</string>
+    <string name="widget_description">Quick-launch Kiyara Hindi &amp; English AI Voice Assistant from your home screen.</string>
+    <string name="hud_subtitle">KIYARA AI // HINDI &amp; ENGLISH VOICE</string>
+    <string name="hint_command">बोलें या संदेश लिखें... / Type command...</string>
+    <string name="status_standby">STANDBY</string>
+    <string name="status_listening">LISTENING...</string>
+    <string name="status_processing">THINKING...</string>
+    <string name="status_speaking">SPEAKING...</string>
+    <string name="overlay_channel_name">Kiyara Floating Bubble</string>
+    <string name="reminder_channel_name">Kiyara Reminders</string>
+    <string name="settings_title">KIYARA CONFIG</string>
+    <string name="memory_title">KIYARA MEMORY</string>
+</resources>

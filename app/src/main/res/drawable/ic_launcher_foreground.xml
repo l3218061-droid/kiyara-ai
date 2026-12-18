@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer subtle glow ring -->
+    <path
+        android:pathData="M54,18 A36,36 0 1,1 53.99,18 Z"
+        android:strokeWidth="1.5"
+        android:strokeColor="#4400E5FF"
+        android:fillColor="#00000000" />
+    <!-- Main cyan reactor ring -->
+    <path
+        android:pathData="M54,26 A28,28 0 1,1 53.99,26 Z"
+        android:strokeWidth="4"
+        android:strokeColor="#00E5FF"
+        android:fillColor="#041525" />
+    <!-- Segmented coil arcs -->
+    <path
+        android:pathData="M54,20 L54,29 M54,79 L54,88 M20,54 L29,54 M79,54 L88,54"
+        android:strokeWidth="3"
+        android:strokeColor="#80D8FF"
+        android:strokeLineCap="round" />
+    <!-- Inner energy ring -->
+    <path
+        android:pathData="M54,39 A15,15 0 1,1 53.99,39 Z"
+        android:strokeWidth="2.5"
+        android:strokeColor="#80D8FF"
+        android:fillColor="#0A3A55" />
+    <!-- Reactor core -->
+    <path
+        android:pathData="M54,46 A8,8 0 1,1 53.99,46 Z"
+        android:fillColor="#E6F7FF" />
+</vector>

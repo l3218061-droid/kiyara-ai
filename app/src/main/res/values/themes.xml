@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.JarvisHUD" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/hud_cyan</item>
+        <item name="colorOnPrimary">@color/hud_bg_deep</item>
+        <item name="colorSecondary">@color/hud_blue</item>
+        <item name="colorSurface">@color/hud_panel</item>
+        <item name="colorOnSurface">@color/hud_text_primary</item>
+        <item name="android:windowBackground">@color/hud_bg</item>
+        <item name="android:statusBarColor">@color/hud_bg_deep</item>
+        <item name="android:navigationBarColor">@color/hud_bg_deep</item>
+        <item name="android:textColorPrimary">@color/hud_text_primary</item>
+        <item name="android:textColorSecondary">@color/hud_text_secondary</item>
+    </style>
+
+    <style name="HudButton" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:textColor">@color/hud_cyan</item>
+        <item name="strokeColor">@color/hud_border_bright</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="cornerRadius">6dp</item>
+        <item name="android:letterSpacing">0.12</item>
+        <item name="android:textSize">11sp</item>
+        <item name="android:fontFamily">monospace</item>
+    </style>
+
+    <style name="HudInput" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxStrokeColor">@color/hud_cyan</item>
+        <item name="boxBackgroundColor">@color/hud_panel</item>
+        <item name="hintTextColor">@color/hud_cyan_soft</item>
+        <item name="boxCornerRadiusTopStart">6dp</item>
+        <item name="boxCornerRadiusTopEnd">6dp</item>
+        <item name="boxCornerRadiusBottomStart">6dp</item>
+        <item name="boxCornerRadiusBottomEnd">6dp</item>
+    </style>
+</resources>
